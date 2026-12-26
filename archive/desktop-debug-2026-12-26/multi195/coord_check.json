@@ -1,0 +1,212 @@
+[
+  {
+    "status": "success",
+    "fps": 32.5,
+    "candidates": [
+      {
+        "candidate_id": 352164001,
+        "display_id": 1,
+        "color": "black",
+        "shape": "cuboid",
+        "area_px": 875,
+        "metrics": {
+          "aspect_ratio": 1.635,
+          "fill": 0.877,
+          "circularity": 0.727,
+          "vertices": 5
+        },
+        "pixel_center": [
+          210.6,
+          234.3
+        ],
+        "cx": 210.6,
+        "cy": 234.3,
+        "bbox": [
+          196,
+          214,
+          30,
+          42
+        ],
+        "x_cm": 20.81,
+        "y_cm": -9.57,
+        "graspable": true,
+        "reason": "\u5728\u53ef\u6293\u533a\u57df\u5185"
+      }
+    ],
+    "containers": [
+      {
+        "color": "red",
+        "shape": "box",
+        "class": "container",
+        "bbox": [
+          456,
+          140,
+          112,
+          106
+        ],
+        "pixel_center": [
+          509.9,
+          192.5
+        ],
+        "area_px": 10667,
+        "graspable": false,
+        "aspect_ratio": 1.057,
+        "fill": 0.915,
+        "circularity": 0.767,
+        "vertices": 4,
+        "nominal_desk_cm": [
+          16.519,
+          11.791
+        ],
+        "reference_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003",
+        "x_cm": 20.52,
+        "y_cm": 20.62,
+        "radius_cm": 9.0,
+        "container_id": 352164500,
+        "place_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003"
+      }
+    ],
+    "place_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003",
+    "detail": "\u6309\u7269\u5757\u548c\u76ee\u6807\u76d2\u989c\u8272\u3001\u4f4d\u7f6e\u9009\u540c\u5e27candidate_id\u548ccontainer_id\uff0c\u7981\u6b62\u7f16\u5750\u6807"
+  },
+  {
+    "status": "success",
+    "fps": 29.3,
+    "candidates": [
+      {
+        "candidate_id": 352165001,
+        "display_id": 1,
+        "color": "black",
+        "shape": "cuboid",
+        "area_px": 878,
+        "metrics": {
+          "aspect_ratio": 1.634,
+          "fill": 0.864,
+          "circularity": 0.722,
+          "vertices": 5
+        },
+        "pixel_center": [
+          210.7,
+          234.3
+        ],
+        "cx": 210.7,
+        "cy": 234.3,
+        "bbox": [
+          196,
+          214,
+          30,
+          42
+        ],
+        "x_cm": 20.81,
+        "y_cm": -9.57,
+        "graspable": true,
+        "reason": "\u5728\u53ef\u6293\u533a\u57df\u5185"
+      }
+    ],
+    "containers": [
+      {
+        "color": "red",
+        "shape": "box",
+        "class": "container",
+        "bbox": [
+          456,
+          140,
+          112,
+          106
+        ],
+        "pixel_center": [
+          509.9,
+          192.6
+        ],
+        "area_px": 10659,
+        "graspable": false,
+        "aspect_ratio": 1.057,
+        "fill": 0.915,
+        "circularity": 0.769,
+        "vertices": 4,
+        "nominal_desk_cm": [
+          16.531,
+          11.79
+        ],
+        "reference_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003",
+        "x_cm": 20.53,
+        "y_cm": 20.62,
+        "radius_cm": 8.9,
+        "container_id": 352165500,
+        "place_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003"
+      }
+    ],
+    "place_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003",
+    "detail": "\u6309\u7269\u5757\u548c\u76ee\u6807\u76d2\u989c\u8272\u3001\u4f4d\u7f6e\u9009\u540c\u5e27candidate_id\u548ccontainer_id\uff0c\u7981\u6b62\u7f16\u5750\u6807"
+  },
+  {
+    "status": "success",
+    "fps": 29.3,
+    "candidates": [
+      {
+        "candidate_id": 352166001,
+        "display_id": 1,
+        "color": "black",
+        "shape": "cuboid",
+        "area_px": 875,
+        "metrics": {
+          "aspect_ratio": 1.635,
+          "fill": 0.876,
+          "circularity": 0.72,
+          "vertices": 5
+        },
+        "pixel_center": [
+          210.6,
+          234.4
+        ],
+        "cx": 210.6,
+        "cy": 234.4,
+        "bbox": [
+          196,
+          214,
+          30,
+          42
+        ],
+        "x_cm": 20.81,
+        "y_cm": -9.58,
+        "graspable": true,
+        "reason": "\u5728\u53ef\u6293\u533a\u57df\u5185"
+      }
+    ],
+    "containers": [
+      {
+        "color": "red",
+        "shape": "box",
+        "class": "container",
+        "bbox": [
+          456,
+          140,
+          112,
+          106
+        ],
+        "pixel_center": [
+          509.9,
+          192.6
+        ],
+        "area_px": 10663,
+        "graspable": false,
+        "aspect_ratio": 1.057,
+        "fill": 0.915,
+        "circularity": 0.769,
+        "vertices": 4,
+        "nominal_desk_cm": [
+          16.531,
+          11.79
+        ],
+        "reference_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003",
+        "x_cm": 20.53,
+        "y_cm": 20.62,
+        "radius_cm": 8.9,
+        "container_id": 352166500,
+        "place_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003"
+      }
+    ],
+    "place_error": "\u8d85\u51fa\u76d2\u5b50\u5355\u70b9\u6821\u6b63\u8303\u56f4\uff0c\u5750\u6807\u4ec5\u4f9b\u53c2\u8003",
+    "detail": "\u6309\u7269\u5757\u548c\u76ee\u6807\u76d2\u989c\u8272\u3001\u4f4d\u7f6e\u9009\u540c\u5e27candidate_id\u548ccontainer_id\uff0c\u7981\u6b62\u7f16\u5750\u6807"
+  }
+]

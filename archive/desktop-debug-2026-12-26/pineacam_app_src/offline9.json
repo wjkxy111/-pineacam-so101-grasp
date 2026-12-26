@@ -1,0 +1,347 @@
+{
+  "offline": true,
+  "polygon": [
+    [
+      20,
+      70
+    ],
+    [
+      230,
+      70
+    ],
+    [
+      230,
+      110
+    ],
+    [
+      410,
+      110
+    ],
+    [
+      410,
+      70
+    ],
+    [
+      590,
+      70
+    ],
+    [
+      590,
+      410
+    ],
+    [
+      20,
+      410
+    ]
+  ],
+  "candidates": [
+    {
+      "candidate_id": 1,
+      "color": "black",
+      "shape": "cube",
+      "metrics": {
+        "aspect_ratio": 1.125,
+        "fill": 0.884,
+        "circularity": 0.766,
+        "vertices": 4
+      },
+      "pixel_center": [
+        210.1,
+        151.0
+      ],
+      "bbox": [
+        194,
+        133,
+        33,
+        36
+      ],
+      "area_px": 897,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 2,
+      "color": "blue",
+      "shape": "cuboid",
+      "metrics": {
+        "aspect_ratio": 1.345,
+        "fill": 0.925,
+        "circularity": 0.756,
+        "vertices": 4
+      },
+      "pixel_center": [
+        397.7,
+        172.6
+      ],
+      "bbox": [
+        378,
+        158,
+        40,
+        30
+      ],
+      "area_px": 1046,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 3,
+      "color": "blue",
+      "shape": "cylinder",
+      "metrics": {
+        "aspect_ratio": 1.148,
+        "fill": 0.803,
+        "circularity": 0.727,
+        "vertices": 6
+      },
+      "pixel_center": [
+        268.1,
+        182.7
+      ],
+      "bbox": [
+        254,
+        168,
+        28,
+        32
+      ],
+      "area_px": 672,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 4,
+      "color": "black",
+      "shape": "cylinder",
+      "metrics": {
+        "aspect_ratio": 1.154,
+        "fill": 0.786,
+        "circularity": 0.864,
+        "vertices": 7
+      },
+      "pixel_center": [
+        335.5,
+        192.3
+      ],
+      "bbox": [
+        323,
+        177,
+        27,
+        31
+      ],
+      "area_px": 613,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 5,
+      "color": "black",
+      "shape": "cuboid",
+      "metrics": {
+        "aspect_ratio": 1.704,
+        "fill": 0.855,
+        "circularity": 0.655,
+        "vertices": 4
+      },
+      "pixel_center": [
+        424.7,
+        208.8
+      ],
+      "bbox": [
+        406,
+        193,
+        39,
+        33
+      ],
+      "area_px": 659,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 6,
+      "color": "blue",
+      "shape": "cube",
+      "metrics": {
+        "aspect_ratio": 1.0,
+        "fill": 0.858,
+        "circularity": 0.728,
+        "vertices": 4
+      },
+      "pixel_center": [
+        269.4,
+        231.7
+      ],
+      "bbox": [
+        254,
+        216,
+        32,
+        32
+      ],
+      "area_px": 825,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 7,
+      "color": "red",
+      "shape": "cylinder",
+      "metrics": {
+        "aspect_ratio": 1.0,
+        "fill": 0.812,
+        "circularity": 0.739,
+        "vertices": 7
+      },
+      "pixel_center": [
+        351.1,
+        249.6
+      ],
+      "bbox": [
+        336,
+        234,
+        32,
+        32
+      ],
+      "area_px": 780,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 8,
+      "color": "red",
+      "shape": "cube",
+      "metrics": {
+        "aspect_ratio": 1.072,
+        "fill": 0.861,
+        "circularity": 0.686,
+        "vertices": 4
+      },
+      "pixel_center": [
+        411.2,
+        257.3
+      ],
+      "bbox": [
+        392,
+        240,
+        40,
+        36
+      ],
+      "area_px": 1049,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    },
+    {
+      "candidate_id": 9,
+      "color": "red",
+      "shape": "cuboid",
+      "metrics": {
+        "aspect_ratio": 1.586,
+        "fill": 0.843,
+        "circularity": 0.648,
+        "vertices": 4
+      },
+      "pixel_center": [
+        212.0,
+        266.7
+      ],
+      "bbox": [
+        196,
+        246,
+        32,
+        44
+      ],
+      "area_px": 1008,
+      "x_cm": null,
+      "y_cm": null,
+      "angle_deg": 0.0,
+      "graspable": false,
+      "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+    }
+  ],
+  "containers": [
+    {
+      "color": "red",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        68,
+        172,
+        124,
+        108
+      ],
+      "pixel_center": [
+        130.3,
+        226.4
+      ],
+      "area_px": 11236,
+      "graspable": false,
+      "aspect_ratio": 1.138,
+      "fill": 0.917,
+      "circularity": 0.723,
+      "vertices": 4
+    },
+    {
+      "color": "black",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        450,
+        167,
+        110,
+        99
+      ],
+      "pixel_center": [
+        504.3,
+        216.4
+      ],
+      "area_px": 9913,
+      "graspable": false,
+      "aspect_ratio": 1.112,
+      "fill": 0.928,
+      "circularity": 0.799,
+      "vertices": 4
+    },
+    {
+      "color": "blue",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        448,
+        70,
+        104,
+        82
+      ],
+      "pixel_center": [
+        498.4,
+        108.8
+      ],
+      "area_px": 7809,
+      "graspable": false,
+      "aspect_ratio": 1.272,
+      "fill": 0.936,
+      "circularity": 0.71,
+      "vertices": 4
+    }
+  ]
+}

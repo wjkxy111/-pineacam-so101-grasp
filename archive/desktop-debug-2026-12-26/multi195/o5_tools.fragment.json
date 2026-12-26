@@ -1,0 +1,89 @@
+{
+  "_说明": "合并进板上 /root/o5_config.json（先把程序目录 config.example.json 完整复制过去再改，不要只写几个字段；改前先在首页退出 Harness）。foreground.mode 建议 audio 纯语音，把摄像头留给本地检测服务；taskPrompt 用 agent_prompt.md 的内容。Key 不要写进仓库。",
+  "tools": {
+    "custom": {
+      "http": [
+        {
+          "background": false,
+          "description": "静默检测。candidates 按物块颜色、形状和位置匹配，containers 单独核对盒色。唯一匹配且可抓、单盒符合要求、place_error 为空就直接执行，不反问。盒旁有其他物块不代表障碍。",
+          "foreground": true,
+          "name": "detect_blocks",
+          "parameters": {
+            "properties": {},
+            "type": "object"
+          },
+          "timeoutSeconds": 30,
+          "url": "http://127.0.0.1:8010/tool/detect_blocks"
+        },
+        {
+          "background": false,
+          "description": "只传最新检测的物块 candidate_id。自动放入唯一检测盒并复位，不能按参数选盒。先核对指定盒色，条件满足直接调用一次。拒绝时按实际原因简报一次，路径预检失败不等于盒旁有障碍。",
+          "foreground": true,
+          "name": "pick_block",
+          "parameters": {
+            "properties": {
+              "candidate_id": {
+                "description": "detect_blocks 返回的候选编号",
+                "type": "integer"
+              }
+            },
+            "required": [
+              "candidate_id"
+            ],
+            "type": "object"
+          },
+          "timeoutSeconds": 90,
+          "url": "http://127.0.0.1:8010/tool/pick_block"
+        },
+        {
+          "background": false,
+          "description": "仅查询上次放入结果，不执行放置。pick_block 成功后无需调用或再次播报。",
+          "foreground": true,
+          "name": "place_object",
+          "parameters": {
+            "properties": {},
+            "type": "object"
+          },
+          "timeoutSeconds": 90,
+          "url": "http://127.0.0.1:8010/tool/place_object"
+        },
+        {
+          "background": false,
+          "description": "静默查询机械臂状态。结果不明时核实，禁止自动重抓。",
+          "foreground": true,
+          "name": "arm_status",
+          "parameters": {
+            "properties": {},
+            "type": "object"
+          },
+          "timeoutSeconds": 15,
+          "url": "http://127.0.0.1:8010/tool/arm_status"
+        },
+        {
+          "background": false,
+          "description": "让机械臂回到安全位。",
+          "foreground": true,
+          "name": "reset_home",
+          "parameters": {
+            "properties": {},
+            "type": "object"
+          },
+          "timeoutSeconds": 60,
+          "url": "http://127.0.0.1:8010/tool/reset_home"
+        },
+        {
+          "background": false,
+          "description": "立即急停机械臂。用户说停、危险或抓错时立刻调用。",
+          "foreground": true,
+          "name": "stop_arm",
+          "parameters": {
+            "properties": {},
+            "type": "object"
+          },
+          "timeoutSeconds": 10,
+          "url": "http://127.0.0.1:8010/tool/stop_arm"
+        }
+      ]
+    }
+  }
+}

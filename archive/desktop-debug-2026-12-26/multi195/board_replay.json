@@ -1,0 +1,129 @@
+{
+  "status": "success",
+  "fps": 0,
+  "candidates": [
+    {
+      "candidate_id": 364905001,
+      "display_id": 1,
+      "color": "black",
+      "shape": "cube",
+      "area_px": 1489,
+      "metrics": {
+        "aspect_ratio": 1.189,
+        "fill": 0.915,
+        "circularity": 0.862,
+        "vertices": 6
+      },
+      "pixel_center": [
+        545.6,
+        347.7
+      ],
+      "cx": 545.6,
+      "cy": 347.7,
+      "bbox": [
+        526,
+        326,
+        38,
+        45
+      ],
+      "x_cm": 33.5,
+      "y_cm": 13.11,
+      "graspable": false,
+      "reason": "\u8d85\u51fa\u5df2\u9a8c\u8bc1\u53ef\u6293\u533a\u57df"
+    }
+  ],
+  "containers": [
+    {
+      "color": "red",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        31,
+        73,
+        106,
+        104
+      ],
+      "pixel_center": [
+        83.7,
+        125.1
+      ],
+      "area_px": 9824,
+      "graspable": false,
+      "aspect_ratio": 1.019,
+      "fill": 0.908,
+      "circularity": 0.701,
+      "vertices": 4,
+      "nominal_desk_cm": [
+        5.754,
+        -20.774
+      ],
+      "x_cm": 4.21,
+      "y_cm": -21.73,
+      "radius_cm": 10.9,
+      "container_id": 364905500,
+      "place_error": "\u76d2\u5b50\u672a\u6807\u5b9a\u6216\u8d85\u51fa\u5de5\u4f5c\u533a"
+    },
+    {
+      "color": "black",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        426,
+        82,
+        97,
+        99
+      ],
+      "pixel_center": [
+        474.1,
+        131.1
+      ],
+      "area_px": 9117,
+      "graspable": false,
+      "aspect_ratio": 1.021,
+      "fill": 0.969,
+      "circularity": 0.819,
+      "vertices": 4,
+      "nominal_desk_cm": [
+        8.866,
+        9.706
+      ],
+      "x_cm": 9.93,
+      "y_cm": 15.93,
+      "radius_cm": 12.3,
+      "container_id": 364905501,
+      "place_error": null
+    },
+    {
+      "color": "blue",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        157,
+        73,
+        92,
+        92
+      ],
+      "pixel_center": [
+        203.5,
+        119.1
+      ],
+      "area_px": 7803,
+      "graspable": false,
+      "aspect_ratio": 1.0,
+      "fill": 0.942,
+      "circularity": 0.657,
+      "vertices": 4,
+      "nominal_desk_cm": [
+        5.699,
+        -10.707
+      ],
+      "x_cm": 4.38,
+      "y_cm": -10.96,
+      "radius_cm": 8.8,
+      "container_id": 364905502,
+      "place_error": "\u76d2\u5b50\u672a\u6807\u5b9a\u6216\u8d85\u51fa\u5de5\u4f5c\u533a"
+    }
+  ],
+  "place_error": null,
+  "detail": "\u6309\u7269\u5757\u548c\u76ee\u6807\u76d2\u989c\u8272\u3001\u4f4d\u7f6e\u9009\u540c\u5e27candidate_id\u548ccontainer_id\uff0c\u7981\u6b62\u7f16\u5750\u6807"
+}

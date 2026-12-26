@@ -1,0 +1,1192 @@
+{
+  "workspace_cm": {
+    "x_max": 28,
+    "x_min": 8,
+    "y_max": 16,
+    "y_min": -16
+  },
+  "samples": [
+    {
+      "status": "success",
+      "fps": 33.9,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 989,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.909,
+            "circularity": 0.774,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.5,
+            180.4
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.99,
+          "y_cm": 10.02,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1055,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.933,
+            "circularity": 0.769,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.0,
+            188.3
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.01,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 1000,
+          "metrics": {
+            "aspect_ratio": 1.167,
+            "fill": 0.953,
+            "circularity": 0.824,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.2,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            31
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            203.0,
+            269.1
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 25.0,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 33.9,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 993,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.912,
+            "circularity": 0.777,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.5,
+            180.3
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.97,
+          "y_cm": 10.02,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1058,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.936,
+            "circularity": 0.765,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.0,
+            188.4
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.01,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 994,
+          "metrics": {
+            "aspect_ratio": 1.167,
+            "fill": 0.947,
+            "circularity": 0.811,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.1,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            31
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            202.9,
+            269.0
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 24.99,
+          "y_cm": -10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 33.9,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 993,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.912,
+            "circularity": 0.777,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.4,
+            180.3
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.98,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1051,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.929,
+            "circularity": 0.766,
+            "vertices": 4
+          },
+          "pixel_center": [
+            207.9,
+            188.3
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.0,
+          "y_cm": -10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 997,
+          "metrics": {
+            "aspect_ratio": 1.167,
+            "fill": 0.95,
+            "circularity": 0.821,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.2,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            31
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            202.9,
+            269.0
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 24.99,
+          "y_cm": -10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 36.2,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 981,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.901,
+            "circularity": 0.768,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.6,
+            180.2
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.97,
+          "y_cm": 10.03,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1062,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.939,
+            "circularity": 0.767,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.1,
+            188.4
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.02,
+          "y_cm": -9.98,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 993,
+          "metrics": {
+            "aspect_ratio": 1.129,
+            "fill": 0.916,
+            "circularity": 0.807,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.1,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            32
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            202.9,
+            269.0
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 24.99,
+          "y_cm": -10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 36.2,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 1004,
+          "metrics": {
+            "aspect_ratio": 1.061,
+            "fill": 0.87,
+            "circularity": 0.752,
+            "vertices": 5
+          },
+          "pixel_center": [
+            482.6,
+            180.1
+          ],
+          "bbox": [
+            466,
+            162,
+            34,
+            36
+          ],
+          "x_cm": 14.96,
+          "y_cm": 10.03,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1053,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.931,
+            "circularity": 0.729,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.0,
+            188.3
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.01,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 997,
+          "metrics": {
+            "aspect_ratio": 1.161,
+            "fill": 0.894,
+            "circularity": 0.785,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.1,
+            267.2
+          ],
+          "bbox": [
+            471,
+            252,
+            37,
+            32
+          ],
+          "x_cm": 25.01,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1140,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.881,
+            "circularity": 0.757,
+            "vertices": 4
+          },
+          "pixel_center": [
+            203.0,
+            269.0
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 24.99,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 36.2,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 1004,
+          "metrics": {
+            "aspect_ratio": 1.061,
+            "fill": 0.87,
+            "circularity": 0.752,
+            "vertices": 5
+          },
+          "pixel_center": [
+            482.4,
+            180.3
+          ],
+          "bbox": [
+            466,
+            162,
+            34,
+            36
+          ],
+          "x_cm": 14.98,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1055,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.933,
+            "circularity": 0.769,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.0,
+            188.3
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.01,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 996,
+          "metrics": {
+            "aspect_ratio": 1.167,
+            "fill": 0.949,
+            "circularity": 0.82,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.2,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            31
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1148,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.887,
+            "circularity": 0.763,
+            "vertices": 4
+          },
+          "pixel_center": [
+            203.0,
+            269.0
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 24.98,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 36.2,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 993,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.912,
+            "circularity": 0.777,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.5,
+            180.3
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.98,
+          "y_cm": 10.02,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1058,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.936,
+            "circularity": 0.765,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.0,
+            188.4
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.01,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 995,
+          "metrics": {
+            "aspect_ratio": 1.167,
+            "fill": 0.948,
+            "circularity": 0.811,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.2,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            31
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            203.0,
+            269.1
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 25.0,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 35.6,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 997,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.916,
+            "circularity": 0.781,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.4,
+            180.3
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.98,
+          "y_cm": 10.02,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1066,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.943,
+            "circularity": 0.77,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.2,
+            188.5
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.02,
+          "y_cm": -9.98,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 990,
+          "metrics": {
+            "aspect_ratio": 1.129,
+            "fill": 0.912,
+            "circularity": 0.797,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.1,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            32
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            203.0,
+            269.1
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 25.0,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 35.6,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 989,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.909,
+            "circularity": 0.774,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.6,
+            180.3
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.98,
+          "y_cm": 10.02,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1051,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.929,
+            "circularity": 0.766,
+            "vertices": 4
+          },
+          "pixel_center": [
+            207.9,
+            188.3
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.0,
+          "y_cm": -10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 994,
+          "metrics": {
+            "aspect_ratio": 1.129,
+            "fill": 0.917,
+            "circularity": 0.808,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.1,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            32
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1152,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.89,
+            "circularity": 0.759,
+            "vertices": 4
+          },
+          "pixel_center": [
+            203.0,
+            269.1
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 25.0,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    },
+    {
+      "status": "success",
+      "fps": 35.6,
+      "candidates": [
+        {
+          "candidate_id": 1,
+          "color": "blue",
+          "shape": "cube",
+          "area_px": 989,
+          "metrics": {
+            "aspect_ratio": 1.0,
+            "fill": 0.909,
+            "circularity": 0.774,
+            "vertices": 6
+          },
+          "pixel_center": [
+            482.6,
+            180.3
+          ],
+          "bbox": [
+            466,
+            164,
+            34,
+            34
+          ],
+          "x_cm": 14.98,
+          "y_cm": 10.02,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 2,
+          "color": "blue",
+          "shape": "cuboid",
+          "area_px": 1055,
+          "metrics": {
+            "aspect_ratio": 1.345,
+            "fill": 0.933,
+            "circularity": 0.769,
+            "vertices": 4
+          },
+          "pixel_center": [
+            208.0,
+            188.3
+          ],
+          "bbox": [
+            188,
+            174,
+            40,
+            30
+          ],
+          "x_cm": 15.01,
+          "y_cm": -9.99,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 3,
+          "color": "black",
+          "shape": "cube",
+          "area_px": 994,
+          "metrics": {
+            "aspect_ratio": 1.129,
+            "fill": 0.916,
+            "circularity": 0.8,
+            "vertices": 4
+          },
+          "pixel_center": [
+            489.1,
+            267.1
+          ],
+          "bbox": [
+            472,
+            252,
+            36,
+            32
+          ],
+          "x_cm": 25.0,
+          "y_cm": 10.01,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        },
+        {
+          "candidate_id": 4,
+          "color": "red",
+          "shape": "cube",
+          "area_px": 1148,
+          "metrics": {
+            "aspect_ratio": 1.057,
+            "fill": 0.886,
+            "circularity": 0.756,
+            "vertices": 4
+          },
+          "pixel_center": [
+            202.9,
+            268.9
+          ],
+          "bbox": [
+            184,
+            252,
+            38,
+            36
+          ],
+          "x_cm": 24.98,
+          "y_cm": -10.0,
+          "graspable": true,
+          "reason": "在可抓区域内"
+        }
+      ],
+      "containers": [],
+      "detail": "按颜色、形状和位置选candidate_id；不要自己编坐标"
+    }
+  ],
+  "errors_cm_in_marker_order": [
+    [
+      0.022360679774997422,
+      0.014142135623730649,
+      0.009999999999999787,
+      0.009999999999999787
+    ],
+    [
+      0.03605551275463913,
+      0.014142135623730649,
+      0.009999999999999787,
+      0.010000000000001563
+    ],
+    [
+      0.022360679774997422,
+      0.0,
+      0.009999999999999787,
+      0.010000000000001563
+    ],
+    [
+      0.042426406871191945,
+      0.028284271247461298,
+      0.0,
+      0.010000000000001563
+    ],
+    [
+      0.049999999999998934,
+      0.014142135623730649,
+      0.014142135623731905,
+      0.014142135623731905
+    ],
+    [
+      0.022360679774997422,
+      0.014142135623730649,
+      0.009999999999999787,
+      0.022360679774997422
+    ],
+    [
+      0.028284271247461298,
+      0.014142135623730649,
+      0.009999999999999787,
+      0.009999999999999787
+    ],
+    [
+      0.028284271247461298,
+      0.028284271247461298,
+      0.0,
+      0.009999999999999787
+    ],
+    [
+      0.028284271247461298,
+      0.0,
+      0.009999999999999787,
+      0.009999999999999787
+    ],
+    [
+      0.028284271247461298,
+      0.014142135623730649,
+      0.009999999999999787,
+      0.019999999999999574
+    ]
+  ]
+}

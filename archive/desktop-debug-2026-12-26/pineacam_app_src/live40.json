@@ -1,0 +1,7042 @@
+[
+ {
+  "status": "success",
+  "fps": 35.1,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 898,
+    "metrics": {
+     "aspect_ratio": 1.132,
+     "fill": 0.885,
+     "circularity": 0.742,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.746,
+     "fill": 0.841,
+     "circularity": 0.631,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 996,
+    "metrics": {
+     "aspect_ratio": 1.606,
+     "fill": 0.843,
+     "circularity": 0.64,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11200,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.919,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9919,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.929,
+    "circularity": 0.801,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.4,
+     108.6
+    ],
+    "area_px": 7773,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.955,
+    "circularity": 0.752,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 35.1,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 900,
+    "metrics": {
+     "aspect_ratio": 1.14,
+     "fill": 0.887,
+     "circularity": 0.746,
+     "vertices": 5
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 660,
+    "metrics": {
+     "aspect_ratio": 1.737,
+     "fill": 0.844,
+     "circularity": 0.63,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.847,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.5
+    ],
+    "area_px": 11188,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.918,
+    "circularity": 0.72,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9913,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.793,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7780,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.933,
+    "circularity": 0.741,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 35.1,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 896,
+    "metrics": {
+     "aspect_ratio": 1.144,
+     "fill": 0.892,
+     "circularity": 0.757,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 665,
+    "metrics": {
+     "aspect_ratio": 1.708,
+     "fill": 0.845,
+     "circularity": 0.64,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.58,
+     "fill": 0.846,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     174,
+     124,
+     106
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11222,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.918,
+    "circularity": 0.734,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9916,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.791,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.7
+    ],
+    "area_px": 7784,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.933,
+    "circularity": 0.739,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 35.1,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 901,
+    "metrics": {
+     "aspect_ratio": 1.123,
+     "fill": 0.881,
+     "circularity": 0.751,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.712,
+     "fill": 0.851,
+     "circularity": 0.634,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     192,
+     39,
+     34
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.088,
+     "fill": 0.768,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.568,
+     "fill": 0.839,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.4
+    ],
+    "area_px": 11212,
+    "graspable": false,
+    "aspect_ratio": 1.146,
+    "fill": 0.918,
+    "circularity": 0.722,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.4
+    ],
+    "area_px": 9908,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.799,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.8
+    ],
+    "area_px": 7777,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.707,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 35.1,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 896,
+    "metrics": {
+     "aspect_ratio": 1.088,
+     "fill": 0.85,
+     "circularity": 0.719,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.0
+    ],
+    "bbox": [
+     193,
+     133,
+     34,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.686,
+     "fill": 0.842,
+     "circularity": 0.624,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 925,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.625,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.2
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.6
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11224,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.918,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.4
+    ],
+    "area_px": 9908,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.802,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.6
+    ],
+    "area_px": 7784,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.933,
+    "circularity": 0.742,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 892,
+    "metrics": {
+     "aspect_ratio": 1.148,
+     "fill": 0.901,
+     "circularity": 0.764,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.725,
+     "fill": 0.841,
+     "circularity": 0.637,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 918,
+    "metrics": {
+     "aspect_ratio": 1.088,
+     "fill": 0.765,
+     "circularity": 0.626,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1009,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.844,
+     "circularity": 0.676,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.9
+    ],
+    "bbox": [
+     198,
+     246,
+     30,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11212,
+    "graspable": false,
+    "aspect_ratio": 1.148,
+    "fill": 0.919,
+    "circularity": 0.722,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9916,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.796,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7759,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.954,
+    "circularity": 0.728,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 897,
+    "metrics": {
+     "aspect_ratio": 1.135,
+     "fill": 0.893,
+     "circularity": 0.751,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 663,
+    "metrics": {
+     "aspect_ratio": 1.707,
+     "fill": 0.837,
+     "circularity": 0.629,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     192,
+     39,
+     34
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.4
+    ],
+    "area_px": 11212,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.919,
+    "circularity": 0.722,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9904,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.927,
+    "circularity": 0.798,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.7
+    ],
+    "area_px": 7767,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 901,
+    "metrics": {
+     "aspect_ratio": 1.137,
+     "fill": 0.892,
+     "circularity": 0.744,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 662,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.852,
+     "circularity": 0.658,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1004,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.84,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11224,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.918,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9915,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.92,
+    "circularity": 0.795,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7763,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.728,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 897,
+    "metrics": {
+     "aspect_ratio": 1.133,
+     "fill": 0.885,
+     "circularity": 0.741,
+     "vertices": 5
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 664,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.855,
+     "circularity": 0.647,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.7,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11204,
+    "graspable": false,
+    "aspect_ratio": 1.15,
+    "fill": 0.92,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.4
+    ],
+    "area_px": 9913,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.8,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.6
+    ],
+    "area_px": 7767,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 895,
+    "metrics": {
+     "aspect_ratio": 1.132,
+     "fill": 0.882,
+     "circularity": 0.74,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 664,
+    "metrics": {
+     "aspect_ratio": 1.72,
+     "fill": 0.844,
+     "circularity": 0.64,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1001,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.837,
+     "circularity": 0.67,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.8
+    ],
+    "bbox": [
+     198,
+     246,
+     30,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11208,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.918,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     168,
+     110,
+     98
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9907,
+    "graspable": false,
+    "aspect_ratio": 1.124,
+    "fill": 0.937,
+    "circularity": 0.797,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7771,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 899,
+    "metrics": {
+     "aspect_ratio": 1.118,
+     "fill": 0.871,
+     "circularity": 0.733,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     34,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 668,
+    "metrics": {
+     "aspect_ratio": 1.723,
+     "fill": 0.877,
+     "circularity": 0.657,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.58,
+     "fill": 0.846,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11217,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.917,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.4
+    ],
+    "area_px": 9914,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.798,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.7
+    ],
+    "area_px": 7779,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.73,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 900,
+    "metrics": {
+     "aspect_ratio": 1.128,
+     "fill": 0.89,
+     "circularity": 0.75,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 663,
+    "metrics": {
+     "aspect_ratio": 1.723,
+     "fill": 0.871,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 930,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.753,
+     "circularity": 0.634,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.2,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1004,
+    "metrics": {
+     "aspect_ratio": 1.58,
+     "fill": 0.843,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.6
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11213,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.917,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.4
+    ],
+    "area_px": 9918,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.804,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.6
+    ],
+    "area_px": 7775,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 899,
+    "metrics": {
+     "aspect_ratio": 1.136,
+     "fill": 0.89,
+     "circularity": 0.753,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 665,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.856,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.7,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11205,
+    "graspable": false,
+    "aspect_ratio": 1.138,
+    "fill": 0.918,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.4
+    ],
+    "area_px": 9921,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.92,
+    "circularity": 0.8,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.7
+    ],
+    "area_px": 7776,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.741,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 898,
+    "metrics": {
+     "aspect_ratio": 1.145,
+     "fill": 0.889,
+     "circularity": 0.745,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 671,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.863,
+     "circularity": 0.66,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.6
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 933,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.756,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.85,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     211.9,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11213,
+    "graspable": false,
+    "aspect_ratio": 1.148,
+    "fill": 0.919,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9918,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.92,
+    "circularity": 0.801,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.7
+    ],
+    "area_px": 7785,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.933,
+    "circularity": 0.744,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 895,
+    "metrics": {
+     "aspect_ratio": 1.141,
+     "fill": 0.89,
+     "circularity": 0.764,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 670,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.862,
+     "circularity": 0.652,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.85,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     211.9,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11228,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.921,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.4
+    ],
+    "area_px": 9921,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.92,
+    "circularity": 0.789,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7788,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.934,
+    "circularity": 0.742,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 29.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 899,
+    "metrics": {
+     "aspect_ratio": 1.137,
+     "fill": 0.89,
+     "circularity": 0.753,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 659,
+    "metrics": {
+     "aspect_ratio": 1.73,
+     "fill": 0.837,
+     "circularity": 0.642,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.75,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11208,
+    "graspable": false,
+    "aspect_ratio": 1.148,
+    "fill": 0.919,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9918,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.92,
+    "circularity": 0.793,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.7
+    ],
+    "area_px": 7766,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.717,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 29.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 903,
+    "metrics": {
+     "aspect_ratio": 1.112,
+     "fill": 0.874,
+     "circularity": 0.746,
+     "vertices": 5
+    },
+    "pixel_center": [
+     210.1,
+     150.9
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 663,
+    "metrics": {
+     "aspect_ratio": 1.723,
+     "fill": 0.871,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1000,
+    "metrics": {
+     "aspect_ratio": 1.575,
+     "fill": 0.842,
+     "circularity": 0.643,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11217,
+    "graspable": false,
+    "aspect_ratio": 1.133,
+    "fill": 0.916,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9910,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.788,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.7
+    ],
+    "area_px": 7761,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.93,
+    "circularity": 0.706,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 29.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 895,
+    "metrics": {
+     "aspect_ratio": 1.141,
+     "fill": 0.89,
+     "circularity": 0.75,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 662,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.852,
+     "circularity": 0.658,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.6
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1000,
+    "metrics": {
+     "aspect_ratio": 1.575,
+     "fill": 0.842,
+     "circularity": 0.643,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     174,
+     124,
+     106
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11206,
+    "graspable": false,
+    "aspect_ratio": 1.138,
+    "fill": 0.918,
+    "circularity": 0.733,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9916,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.8,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.4,
+     108.6
+    ],
+    "area_px": 7752,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.953,
+    "circularity": 0.738,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 29.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 899,
+    "metrics": {
+     "aspect_ratio": 1.133,
+     "fill": 0.887,
+     "circularity": 0.735,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 664,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.854,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 929,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.753,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1001,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.837,
+     "circularity": 0.67,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.8
+    ],
+    "bbox": [
+     198,
+     246,
+     30,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11208,
+    "graspable": false,
+    "aspect_ratio": 1.134,
+    "fill": 0.917,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9910,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.919,
+    "circularity": 0.792,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7788,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.934,
+    "circularity": 0.742,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 29.7,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 897,
+    "metrics": {
+     "aspect_ratio": 1.125,
+     "fill": 0.878,
+     "circularity": 0.738,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     193,
+     133,
+     34,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 665,
+    "metrics": {
+     "aspect_ratio": 1.695,
+     "fill": 0.84,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 930,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.753,
+     "circularity": 0.634,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1004,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.84,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11228,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.918,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.4
+    ],
+    "area_px": 9909,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.805,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.8
+    ],
+    "area_px": 7803,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.935,
+    "circularity": 0.732,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 30.5,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 897,
+    "metrics": {
+     "aspect_ratio": 1.137,
+     "fill": 0.883,
+     "circularity": 0.734,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 659,
+    "metrics": {
+     "aspect_ratio": 1.739,
+     "fill": 0.848,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1004,
+    "metrics": {
+     "aspect_ratio": 1.575,
+     "fill": 0.846,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.4
+    ],
+    "area_px": 11209,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.918,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9905,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.919,
+    "circularity": 0.79,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.6
+    ],
+    "area_px": 7772,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.74,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 30.5,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 894,
+    "metrics": {
+     "aspect_ratio": 1.136,
+     "fill": 0.892,
+     "circularity": 0.749,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 660,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.849,
+     "circularity": 0.643,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1000,
+    "metrics": {
+     "aspect_ratio": 1.575,
+     "fill": 0.842,
+     "circularity": 0.643,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.1,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11220,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.918,
+    "circularity": 0.722,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     168,
+     111,
+     98
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9913,
+    "graspable": false,
+    "aspect_ratio": 1.134,
+    "fill": 0.929,
+    "circularity": 0.807,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.4,
+     108.7
+    ],
+    "area_px": 7792,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.958,
+    "circularity": 0.742,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 30.5,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 898,
+    "metrics": {
+     "aspect_ratio": 1.146,
+     "fill": 0.897,
+     "circularity": 0.752,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 658,
+    "metrics": {
+     "aspect_ratio": 1.745,
+     "fill": 0.854,
+     "circularity": 0.621,
+     "vertices": 5
+    },
+    "pixel_center": [
+     424.7,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.75,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.847,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     174,
+     124,
+     106
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11202,
+    "graspable": false,
+    "aspect_ratio": 1.15,
+    "fill": 0.917,
+    "circularity": 0.732,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9902,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.927,
+    "circularity": 0.795,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.6
+    ],
+    "area_px": 7767,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 30.5,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 896,
+    "metrics": {
+     "aspect_ratio": 1.11,
+     "fill": 0.863,
+     "circularity": 0.731,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.2
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 663,
+    "metrics": {
+     "aspect_ratio": 1.71,
+     "fill": 0.854,
+     "circularity": 0.636,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     192,
+     39,
+     34
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.85,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     211.9,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11221,
+    "graspable": false,
+    "aspect_ratio": 1.15,
+    "fill": 0.919,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9909,
+    "graspable": false,
+    "aspect_ratio": 1.149,
+    "fill": 0.919,
+    "circularity": 0.793,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.5,
+     108.6
+    ],
+    "area_px": 7769,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.955,
+    "circularity": 0.752,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.8,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 898,
+    "metrics": {
+     "aspect_ratio": 1.139,
+     "fill": 0.89,
+     "circularity": 0.752,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 666,
+    "metrics": {
+     "aspect_ratio": 1.7,
+     "fill": 0.841,
+     "circularity": 0.655,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 929,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.763,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.6
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11244,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.918,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9915,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.92,
+    "circularity": 0.797,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.6
+    ],
+    "area_px": 7762,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.93,
+    "circularity": 0.717,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.8,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 895,
+    "metrics": {
+     "aspect_ratio": 1.147,
+     "fill": 0.895,
+     "circularity": 0.75,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 660,
+    "metrics": {
+     "aspect_ratio": 1.685,
+     "fill": 0.838,
+     "circularity": 0.639,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.8
+    ],
+    "bbox": [
+     407,
+     193,
+     38,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 930,
+    "metrics": {
+     "aspect_ratio": 1.057,
+     "fill": 0.753,
+     "circularity": 0.634,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.4
+    ],
+    "area_px": 11221,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.919,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9904,
+    "graspable": false,
+    "aspect_ratio": 1.122,
+    "fill": 0.919,
+    "circularity": 0.794,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.7
+    ],
+    "area_px": 7792,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.934,
+    "circularity": 0.742,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.8,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 897,
+    "metrics": {
+     "aspect_ratio": 1.146,
+     "fill": 0.895,
+     "circularity": 0.744,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 662,
+    "metrics": {
+     "aspect_ratio": 1.723,
+     "fill": 0.869,
+     "circularity": 0.638,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 930,
+    "metrics": {
+     "aspect_ratio": 1.057,
+     "fill": 0.753,
+     "circularity": 0.634,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.6
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.4
+    ],
+    "area_px": 11212,
+    "graspable": false,
+    "aspect_ratio": 1.138,
+    "fill": 0.918,
+    "circularity": 0.722,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9908,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.8,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.7
+    ],
+    "area_px": 7786,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.933,
+    "circularity": 0.719,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.8,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 900,
+    "metrics": {
+     "aspect_ratio": 1.116,
+     "fill": 0.865,
+     "circularity": 0.734,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     193,
+     133,
+     34,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 659,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.848,
+     "circularity": 0.629,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.568,
+     "fill": 0.839,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11228,
+    "graspable": false,
+    "aspect_ratio": 1.128,
+    "fill": 0.917,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9907,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.927,
+    "circularity": 0.802,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.6
+    ],
+    "area_px": 7780,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.933,
+    "circularity": 0.741,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.8,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 894,
+    "metrics": {
+     "aspect_ratio": 1.135,
+     "fill": 0.89,
+     "circularity": 0.749,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.746,
+     "fill": 0.84,
+     "circularity": 0.65,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.847,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11205,
+    "graspable": false,
+    "aspect_ratio": 1.152,
+    "fill": 0.918,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9919,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.929,
+    "circularity": 0.801,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.8
+    ],
+    "area_px": 7815,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.937,
+    "circularity": 0.731,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 896,
+    "metrics": {
+     "aspect_ratio": 1.146,
+     "fill": 0.894,
+     "circularity": 0.757,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 657,
+    "metrics": {
+     "aspect_ratio": 1.718,
+     "fill": 0.849,
+     "circularity": 0.642,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     32
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.75,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11225,
+    "graspable": false,
+    "aspect_ratio": 1.145,
+    "fill": 0.917,
+    "circularity": 0.724,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9914,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.798,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.4,
+     108.9
+    ],
+    "area_px": 7821,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.961,
+    "circularity": 0.747,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 893,
+    "metrics": {
+     "aspect_ratio": 1.147,
+     "fill": 0.89,
+     "circularity": 0.755,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 666,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.856,
+     "circularity": 0.641,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.847,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11237,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.918,
+    "circularity": 0.725,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9909,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.795,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     109.1
+    ],
+    "area_px": 7851,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.941,
+    "circularity": 0.736,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 900,
+    "metrics": {
+     "aspect_ratio": 1.133,
+     "fill": 0.891,
+     "circularity": 0.746,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 659,
+    "metrics": {
+     "aspect_ratio": 1.739,
+     "fill": 0.848,
+     "circularity": 0.635,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.75,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.847,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11208,
+    "graspable": false,
+    "aspect_ratio": 1.148,
+    "fill": 0.919,
+    "circularity": 0.721,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9905,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.927,
+    "circularity": 0.794,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     109.0
+    ],
+    "area_px": 7818,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.937,
+    "circularity": 0.72,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 897,
+    "metrics": {
+     "aspect_ratio": 1.132,
+     "fill": 0.883,
+     "circularity": 0.748,
+     "vertices": 5
+    },
+    "pixel_center": [
+     210.0,
+     150.9
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.703,
+     "fill": 0.838,
+     "circularity": 0.644,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.568,
+     "fill": 0.839,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11232,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.92,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     111,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9913,
+    "graspable": false,
+    "aspect_ratio": 1.15,
+    "fill": 0.92,
+    "circularity": 0.797,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.9
+    ],
+    "area_px": 7820,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.937,
+    "circularity": 0.701,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.3,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 888,
+    "metrics": {
+     "aspect_ratio": 1.157,
+     "fill": 0.896,
+     "circularity": 0.74,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 662,
+    "metrics": {
+     "aspect_ratio": 1.688,
+     "fill": 0.851,
+     "circularity": 0.625,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 929,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.763,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11228,
+    "graspable": false,
+    "aspect_ratio": 1.15,
+    "fill": 0.919,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9918,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.929,
+    "circularity": 0.795,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.9
+    ],
+    "area_px": 7826,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.938,
+    "circularity": 0.72,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.6,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 905,
+    "metrics": {
+     "aspect_ratio": 1.13,
+     "fill": 0.887,
+     "circularity": 0.74,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     34,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 664,
+    "metrics": {
+     "aspect_ratio": 1.708,
+     "fill": 0.843,
+     "circularity": 0.64,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1004,
+    "metrics": {
+     "aspect_ratio": 1.606,
+     "fill": 0.85,
+     "circularity": 0.646,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11220,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.919,
+    "circularity": 0.722,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9908,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.799,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.5,
+     108.8
+    ],
+    "area_px": 7773,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.705,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.6,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 899,
+    "metrics": {
+     "aspect_ratio": 1.118,
+     "fill": 0.875,
+     "circularity": 0.74,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 661,
+    "metrics": {
+     "aspect_ratio": 1.713,
+     "fill": 0.835,
+     "circularity": 0.637,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.088,
+     "fill": 0.768,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     174,
+     124,
+     106
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11217,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.917,
+    "circularity": 0.731,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9906,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.927,
+    "circularity": 0.799,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.6,
+     108.8
+    ],
+    "area_px": 7767,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.955,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.6,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 896,
+    "metrics": {
+     "aspect_ratio": 1.151,
+     "fill": 0.896,
+     "circularity": 0.768,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.0,
+     151.0
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 659,
+    "metrics": {
+     "aspect_ratio": 1.723,
+     "fill": 0.866,
+     "circularity": 0.644,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.4,
+     208.8
+    ],
+    "bbox": [
+     406,
+     194,
+     39,
+     32
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 922,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.757,
+     "circularity": 0.628,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.847,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.8
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     174,
+     124,
+     106
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11201,
+    "graspable": false,
+    "aspect_ratio": 1.152,
+    "fill": 0.919,
+    "circularity": 0.73,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.4
+    ],
+    "area_px": 9910,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.799,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.4,
+     108.6
+    ],
+    "area_px": 7779,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.932,
+    "circularity": 0.73,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.6,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 901,
+    "metrics": {
+     "aspect_ratio": 1.141,
+     "fill": 0.895,
+     "circularity": 0.761,
+     "vertices": 4
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 666,
+    "metrics": {
+     "aspect_ratio": 1.727,
+     "fill": 0.856,
+     "circularity": 0.655,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.7
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 926,
+    "metrics": {
+     "aspect_ratio": 1.072,
+     "fill": 0.76,
+     "circularity": 0.631,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.1,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1008,
+    "metrics": {
+     "aspect_ratio": 1.586,
+     "fill": 0.843,
+     "circularity": 0.648,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.3,
+     226.4
+    ],
+    "area_px": 11205,
+    "graspable": false,
+    "aspect_ratio": 1.14,
+    "fill": 0.916,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9913,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.804,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.7
+    ],
+    "area_px": 7767,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.729,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 33.6,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 891,
+    "metrics": {
+     "aspect_ratio": 1.148,
+     "fill": 0.89,
+     "circularity": 0.746,
+     "vertices": 5
+    },
+    "pixel_center": [
+     210.1,
+     151.1
+    ],
+    "bbox": [
+     194,
+     133,
+     33,
+     37
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 659,
+    "metrics": {
+     "aspect_ratio": 1.736,
+     "fill": 0.853,
+     "circularity": 0.655,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.6,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 930,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.753,
+     "circularity": 0.634,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.0,
+     258.1
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1012,
+    "metrics": {
+     "aspect_ratio": 1.556,
+     "fill": 0.842,
+     "circularity": 0.651,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     172,
+     124,
+     108
+    ],
+    "pixel_center": [
+     130.2,
+     226.4
+    ],
+    "area_px": 11228,
+    "graspable": false,
+    "aspect_ratio": 1.142,
+    "fill": 0.917,
+    "circularity": 0.723,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.4,
+     216.5
+    ],
+    "area_px": 9920,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.929,
+    "circularity": 0.803,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     82
+    ],
+    "pixel_center": [
+     498.6,
+     108.8
+    ],
+    "area_px": 7770,
+    "graspable": false,
+    "aspect_ratio": 1.272,
+    "fill": 0.931,
+    "circularity": 0.718,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ },
+ {
+  "status": "success",
+  "fps": 31.2,
+  "candidates": [
+   {
+    "candidate_id": 1,
+    "color": "black",
+    "shape": "cube",
+    "area_px": 894,
+    "metrics": {
+     "aspect_ratio": 1.137,
+     "fill": 0.883,
+     "circularity": 0.763,
+     "vertices": 5
+    },
+    "pixel_center": [
+     210.0,
+     151.1
+    ],
+    "bbox": [
+     193,
+     134,
+     34,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 2,
+    "color": "black",
+    "shape": "cuboid",
+    "area_px": 658,
+    "metrics": {
+     "aspect_ratio": 1.681,
+     "fill": 0.832,
+     "circularity": 0.641,
+     "vertices": 4
+    },
+    "pixel_center": [
+     424.5,
+     208.8
+    ],
+    "bbox": [
+     406,
+     193,
+     39,
+     33
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 3,
+    "color": "red",
+    "shape": "cube",
+    "area_px": 930,
+    "metrics": {
+     "aspect_ratio": 1.086,
+     "fill": 0.753,
+     "circularity": 0.634,
+     "vertices": 6
+    },
+    "pixel_center": [
+     413.2,
+     258.0
+    ],
+    "bbox": [
+     394,
+     240,
+     38,
+     36
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   },
+   {
+    "candidate_id": 4,
+    "color": "red",
+    "shape": "cuboid",
+    "area_px": 1016,
+    "metrics": {
+     "aspect_ratio": 1.568,
+     "fill": 0.839,
+     "circularity": 0.653,
+     "vertices": 4
+    },
+    "pixel_center": [
+     212.0,
+     266.7
+    ],
+    "bbox": [
+     196,
+     246,
+     32,
+     44
+    ],
+    "x_cm": null,
+    "y_cm": null,
+    "graspable": false,
+    "reason": "\u5c1a\u672a\u5b8c\u6210\u684c\u9762\u5750\u6807\u6807\u5b9a"
+   }
+  ],
+  "containers": [
+   {
+    "color": "red",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     68,
+     174,
+     124,
+     106
+    ],
+    "pixel_center": [
+     130.3,
+     226.5
+    ],
+    "area_px": 11205,
+    "graspable": false,
+    "aspect_ratio": 1.148,
+    "fill": 0.919,
+    "circularity": 0.731,
+    "vertices": 4
+   },
+   {
+    "color": "black",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     450,
+     167,
+     110,
+     99
+    ],
+    "pixel_center": [
+     504.3,
+     216.5
+    ],
+    "area_px": 9918,
+    "graspable": false,
+    "aspect_ratio": 1.112,
+    "fill": 0.928,
+    "circularity": 0.804,
+    "vertices": 4
+   },
+   {
+    "color": "blue",
+    "shape": "box",
+    "class": "container",
+    "bbox": [
+     448,
+     70,
+     104,
+     80
+    ],
+    "pixel_center": [
+     498.4,
+     108.7
+    ],
+    "area_px": 7790,
+    "graspable": false,
+    "aspect_ratio": 1.304,
+    "fill": 0.957,
+    "circularity": 0.719,
+    "vertices": 4
+   }
+  ],
+  "detail": "\u6309\u989c\u8272\u3001\u5f62\u72b6\u548c\u4f4d\u7f6e\u9009candidate_id\uff1b\u4e0d\u8981\u81ea\u5df1\u7f16\u5750\u6807"
+ }
+]

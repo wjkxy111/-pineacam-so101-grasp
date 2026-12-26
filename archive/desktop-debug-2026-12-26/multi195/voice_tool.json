@@ -1,0 +1,57 @@
+{
+  "name": "voice_sort",
+  "foreground": true,
+  "background": false,
+  "timeoutSeconds": 100,
+  "url": "http://127.0.0.1:8010/tool/voice_sort",
+  "description": "明确要求移动物块时直接静默调用一次，内部自动检测、匹配、抓放和复位。蓝长方体进红盒传 color=blue,shape=cuboid,box_color=red。不传未提到的字段。等待结果，不说过渡语。",
+  "parameters": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "color": {
+        "type": "string",
+        "enum": [
+          "blue",
+          "red",
+          "black"
+        ],
+        "description": "物块颜色"
+      },
+      "shape": {
+        "type": "string",
+        "enum": [
+          "cuboid",
+          "cube",
+          "cylinder"
+        ],
+        "description": "物块形状，长方体 cuboid，正方体 cube，圆柱 cylinder"
+      },
+      "box_color": {
+        "type": "string",
+        "enum": [
+          "blue",
+          "red",
+          "black"
+        ],
+        "description": "目标盒颜色"
+      },
+      "side": {
+        "type": "string",
+        "enum": [
+          "left",
+          "right"
+        ],
+        "description": "同类物块左右位置"
+      },
+      "box_side": {
+        "type": "string",
+        "enum": [
+          "left",
+          "right"
+        ],
+        "description": "同色盒左右位置"
+      }
+    }
+  }
+}

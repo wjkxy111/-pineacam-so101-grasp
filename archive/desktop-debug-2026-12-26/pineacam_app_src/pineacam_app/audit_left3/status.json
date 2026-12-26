@@ -1,0 +1,47 @@
+﻿[
+    {
+        "status":  "success",
+        "busy":  false,
+        "read_only":  false,
+        "cam_inset_cm":  3.0,
+        "cam_left_cm":  0.3,
+        "wrist_camera":  {
+                             "state":  "ready",
+                             "mode":  "photo",
+                             "ready":  true
+                         },
+        "server_time":  1797697066.714659,
+        "estopped":  false,
+        "last_result":  null
+    },
+    {
+        "status":  "success",
+        "busy":  false,
+        "read_only":  false,
+        "cam_inset_cm":  3.0,
+        "cam_left_cm":  0.3,
+        "wrist_camera":  {
+                             "state":  "ready",
+                             "mode":  "photo",
+                             "ready":  true
+                         },
+        "server_time":  1797697067.1913078,
+        "estopped":  false,
+        "last_result":  null
+    },
+    {
+        "status":  "success",
+        "busy":  false,
+        "read_only":  false,
+        "cam_inset_cm":  3.0,
+        "cam_left_cm":  0.3,
+        "wrist_camera":  {
+                             "state":  "ready",
+                             "mode":  "photo",
+                             "ready":  true
+                         },
+        "server_time":  1797697067.6569774,
+        "estopped":  false,
+        "last_result":  null
+    }
+]

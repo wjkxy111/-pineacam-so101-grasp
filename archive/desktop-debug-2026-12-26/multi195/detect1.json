@@ -1,0 +1,98 @@
+{
+  "status": "success",
+  "fps": 27.0,
+  "candidates": [
+    {
+      "candidate_id": 364602001,
+      "display_id": 1,
+      "color": "blue",
+      "shape": "cuboid",
+      "area_px": 725,
+      "metrics": {
+        "aspect_ratio": 1.698,
+        "fill": 0.819,
+        "circularity": 0.647,
+        "vertices": 4
+      },
+      "pixel_center": [
+        205.1,
+        191.1
+      ],
+      "cx": 205.1,
+      "cy": 191.1,
+      "bbox": [
+        194,
+        172,
+        24,
+        40
+      ],
+      "x_cm": 15.35,
+      "y_cm": -10.21,
+      "graspable": true,
+      "reason": "\u5728\u53ef\u6293\u533a\u57df\u5185"
+    },
+    {
+      "candidate_id": 364602002,
+      "display_id": 2,
+      "color": "red",
+      "shape": "cube",
+      "area_px": 1137,
+      "metrics": {
+        "aspect_ratio": 1.057,
+        "fill": 0.878,
+        "circularity": 0.762,
+        "vertices": 4
+      },
+      "pixel_center": [
+        247.4,
+        239.6
+      ],
+      "cx": 247.4,
+      "cy": 239.6,
+      "bbox": [
+        228,
+        222,
+        38,
+        36
+      ],
+      "x_cm": 21.52,
+      "y_cm": -6.78,
+      "graspable": true,
+      "reason": "\u5728\u53ef\u6293\u533a\u57df\u5185"
+    }
+  ],
+  "containers": [
+    {
+      "color": "red",
+      "shape": "box",
+      "class": "container",
+      "bbox": [
+        450,
+        140,
+        112,
+        110
+      ],
+      "pixel_center": [
+        506.2,
+        194.5
+      ],
+      "area_px": 10920,
+      "graspable": false,
+      "aspect_ratio": 1.064,
+      "fill": 0.915,
+      "circularity": 0.761,
+      "vertices": 4,
+      "nominal_desk_cm": [
+        16.744,
+        11.533
+      ],
+      "x_cm": 15.2,
+      "y_cm": 10.57,
+      "radius_cm": 9.1,
+      "container_id": 364602500,
+      "place_error": null
+    }
+  ],
+  "place_error": null,
+  "detail": "\u6309\u7269\u5757\u548c\u76ee\u6807\u76d2\u989c\u8272\u3001\u4f4d\u7f6e\u9009\u540c\u5e27candidate_id\u548ccontainer_id\uff0c\u7981\u6b62\u7f16\u5750\u6807"
+}

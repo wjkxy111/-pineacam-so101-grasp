@@ -1,0 +1,24 @@
+电脑执行端 http://0.0.0.0:8765，项目目录C:\Users\34542\Desktop\so101
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+电脑执行端 http://0.0.0.0:8765，项目目录C:\Users\34542\Desktop\so101
+Camera prewarm_started=True
+Camera WinRT USB Camera \\?\USB#VID_1E45&PID_0209&MI_00#8&b989890&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\GLOBAL
+Camera WinRT Allowed
+Camera WinRT InitializeAsync
+Camera video unavailable: HRESULT 0x80131501 No working calibrated color record/preview reader
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+Camera WinRT USB Camera \\?\USB#VID_1E45&PID_0209&MI_00#8&b989890&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\GLOBAL
+Camera WinRT Allowed
+Camera WinRT InitializeAsync
+Camera low_lag_photo unavailable: HRESULT 0x80070057 ָ���Ļ������������ڻ����������ڡ�
+Camera WinRT USB Camera \\?\USB#VID_1E45&PID_0209&MI_00#8&b989890&0&0000#{e5323777-f976-4f5b-9b55-b94699c46e44}\GLOBAL
+Camera WinRT Allowed
+Camera WinRT InitializeAsync
+Camera WinRT Photo 1920x1080 candidates=13
+Camera WinRT Selected Photo Auto 1920x1080
+Camera photo warmup_s=4.687
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -

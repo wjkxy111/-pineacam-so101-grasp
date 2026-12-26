@@ -1,0 +1,12 @@
+电脑执行端 http://10.100.152.153:8765，项目目录C:\Users\34542\Desktop\so101
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "POST /tool/pick_and_place HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "POST /tool/reset_home HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "POST /tool/reset_home HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "POST /tool/pick_and_place HTTP/1.1" 200 -
+[executor] "POST /tool/reset_home HTTP/1.1" 200 -
+[executor] "GET /tool/arm_status HTTP/1.1" 200 -
+[executor] "POST /tool/pick_and_place HTTP/1.1" 200 -
