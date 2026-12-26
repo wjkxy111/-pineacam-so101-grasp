@@ -1,0 +1,19 @@
+[Unit]
+Description=PineaCAM voice arm
+After=network.target launcher.service pinea-detector.service pinea-voice.service
+Conflicts=launcher.service pinea-detector.service pinea-voice.service
+RequiresMountsFor=/root /maixapp /usr/local
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=/root/PineaArm
+ExecStart=/usr/local/bin/python3 -u app.py
+Restart=always
+RestartSec=10
+KillMode=mixed
+TimeoutStopSec=25
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
